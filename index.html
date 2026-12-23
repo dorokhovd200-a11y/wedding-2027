@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Данил и Аня — 27.07.2027</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="music-toggle" class="music-btn">🎵 Музыка: Выкл</button>
+  <audio id="bg-music" loop preload="none">
+    <source src="https://pixabay.com" type="audio/mpeg">
+  </audio>
+
+  <main class="scrapbook-wrapper">
+
+    <!-- 1. ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero-card">
+      <div class="doodle-tag">Приглашение на свадьбу • 27.07.2027</div>
+      <h1 class="hand-title names">
+        <span id="groom-name">ДАНИЛ</span>
+        <span class="plus">+</span>
+        <span id="bride-name">АНЯ</span>
+        <span>= ❤️</span>
+      </h1>
+      <div class="heart-frame">
+        <img src="couple_kids.png" alt="Данил и Аня в детстве">
+      </div>
+      <div class="ribbon-badge">Ура! Мы женимся!</div>
+    </section>
+
+    <!-- 2. ПРИВЕТСТВИЕ -->
+    <section class="paper-section text-center">
+      <h2 class="hand-title" id="guest-greeting">Дорогие друзья и родные!</h2>
+      <p class="body-text">
+        Скоро наступит самый важный день в нашей жизни — мы станем семьёй! 
+        Будем счастливы видеть вас рядом в этот особенный момент, чтобы вместе создать 
+        тёплые воспоминания, которые останутся в наших сердцах навсегда.
+      </p>
+    </section>
+
+    <!-- 3. КАЛЕНДАРЬ (ИЮЛЬ 2027) -->
+    <section class="calendar-card text-center">
+      <h2 class="hand-title">ИЮЛЬ 2027</h2>
+      <div class="cal-grid">
+        <div class="cal-head">ПН</div><div class="cal-head">ВТ</div><div class="cal-head">СР</div>
+        <div class="cal-head">ЧТ</div><div class="cal-head">ПТ</div><div class="cal-head">СБ</div><div class="cal-head">ВС</div>
+        <div></div><div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div>
+        <div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div>
+        <div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div>
+        <div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+        <div>26</div><div class="cal-heart"><span>27</span></div><div>28</div><div>29</div><div>30</div><div>31</div><div></div>
+      </div>
+    </section>
+
+    <!-- 4. ЛОКАЦИЯ -->
+    <section class="paper-section text-center">
+      <h2 class="hand-title">ЛОКАЦИЯ</h2>
+      <div class="heart-location">
+        <p class="loc-title">Ресторан «Лазурит»</p>
+        <p class="loc-addr">г. Златоуст, посёлок Айский, 33</p>
+        <a href="https://yandex.ru, посёлок Айский, 33, Ресторан Лазурит" target="_blank" class="btn-pill">Построить маршрут</a>
+      </div>
+    </section>
+
+    <!-- 5. ТАЙМИНГ ДНЯ -->
+    <section class="paper-section">
+      <h2 class="hand-title text-center">ТАЙМИНГ</h2>
+      <div class="timeline">
+        <div class="t-row">
+          <div class="t-time">15:30</div>
+          <div class="t-info"><h3>Сбор гостей</h3><p>встречаемся, обнимаемся и настраиваемся на праздник</p></div>
+        </div>
+        <div class="t-row">
+          <div class="t-time">16:00</div>
+          <div class="t-info"><h3>Выездная регистрация</h3><p>два «я» переплетаются в одно «навсегда»</p></div>
+        </div>
+        <div class="t-row">
+          <div class="t-time">17:00</div>
+          <div class="t-info"><h3>Банкет</h3><p>время вкусной еды, тёплых тостов и танцев</p></div>
+        </div>
+        <div class="t-row">
+          <div class="t-time">22:00</div>
+          <div class="t-info"><h3>Окончание вечера</h3><p>финальный аккорд нашего незабываемого дня</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- 6. ДРЕСС-КОД -->
+    <section class="paper-section text-center">
+      <h2 class="hand-title">ДРЕСС-КОД</h2>
+      <p class="body-text">
+        Этот день мы хотим наполнить светом, красотой и гармонией. 
+        Будем рады, если вы выберете наряды в нашей цветовой палитре:
+      </p>
+      <div class="hearts-palette">
+        <span style="color:#E78A8A;">♥</span>
+        <span style="color:#F2B880;">♥</span>
+        <span style="color:#9CAF88;">♥</span>
+        <span style="color:#7D9D9C;">♥</span>
+        <span style="color:#C9A9A6;">♥</span>
+      </div>
+      <div class="dresses-row">
+        <div class="dress-item"><div class="dress-card" style="background:#F7D6D6;">👗</div><span>Пудра</span></div>
+        <div class="dress-item"><div class="dress-card" style="background:#F9E4C8;">👗</div><span>Шампань</span></div>
+        <div class="dress-item"><div class="dress-card" style="background:#DCE6D5;">👗</div><span>Шалфей</span></div>
+        <div class="dress-item"><div class="dress-card" style="background:#D5E3E6;">👗</div><span>Голубой</span></div>
+        <div class="dress-item"><div class="dress-card" style="background:#E8D5D3;">👗</div><span>Пыльная роза</span></div>
+      </div>
+    </section>
+
+    <!-- 7. ЧАТ ВОСПОМИНАНИЙ (показывается только при ?role=friend) -->
+    <section class="memories-box text-center" id="memories-section" style="display:none;">
+      <h2 class="hand-title">ВОСПОМИНАНИЯ</h2>
+      <p class="body-text">
+        Мы создали Telegram-группу, куда вы сможете скидывать все фотографии и видео со свадьбы!
+      </p>
+      <a href="#" id="tg-chat-link" target="_blank" class="btn-pill olive">Вступить в группу</a>
+    </section>
+
+    <!-- 8. АНКЕТА ГОСТЯ (RSVP) -->
+    <section class="paper-section" id="rsvp">
+      <h2 class="hand-title text-center">АНКЕТА ГОСТЯ</h2>
+      <p class="body-text text-center">Пожалуйста, заполните небольшую анкету для нашего комфорта:</p>
+
+      <form id="rsvp-form" class="rsvp-form">
+        <label class="field-label">Ваше имя и фамилия *
+          <input type="text" name="name" id="input-name" placeholder="Введите имя и фамилию" required>
+        </label>
+
+        <label class="field-label">Ваш номер телефона *
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+        </label>
+
+        <div class="field-group">
+          <span class="field-label">Подтвердите своё присутствие *</span>
+          <label class="radio-row"><input type="radio" name="attendance" value="Да, с радостью приду" checked> Да, с радостью приду</label>
+          <label class="radio-row"><input type="radio" name="attendance" value="К сожалению, не смогу прийти"> К сожалению, не смогу прийти</label>
+        </div>
+
+        <div class="field-group" id="plusone-block">
+          <span class="field-label">Вы будете с парой?</span>
+          <label class="radio-row"><input type="radio" name="plusone" value="Нет" checked onchange="togglePartner(false)"> Нет</label>
+          <label class="radio-row"><input type="radio" name="plusone" value="Да" onchange="togglePartner(true)"> Да</label>
+          <input type="text" name="partner_name" id="partner-name-input" placeholder="Укажите, с кем именно (Имя Фамилия)" style="display:none; margin-top:8px;">
+        </div>
+
+        <div class="field-group">
+          <span class="field-label">Ваши предпочтения в напитках:</span>
+          <p class="drink-cat">Лёгкие напитки:</p>
+          <label class="check-row"><input type="checkbox" name="drinks" value="Шампанское"> Шампанское</label>
+
+          <label class="check-row">
+            <input type="checkbox" name="drinks" value="Белое вино" onchange="toggleWine('white-wine-type', this.checked)"> Белое вино
+          </label>
+          <div id="white-wine-type" class="wine-sub" style="display:none;">
+            <label><input type="radio" name="white_type" value="Сухое" checked> Сухое</label>
+            <label><input type="radio" name="white_type" value="Полусладкое"> Полусладкое</label>
+          </div>
+
+          <label class="check-row">
+            <input type="checkbox" name="drinks" value="Красное вино" onchange="toggleWine('red-wine-type', this.checked)"> Красное вино
+          </label>
+          <div id="red-wine-type" class="wine-sub" style="display:none;">
+            <label><input type="radio" name="red_type" value="Сухое" checked> Сухое</label>
+            <label><input type="radio" name="red_type" value="Полусладкое"> Полусладкое</label>
+          </div>
+          <label class="check-row"><input type="checkbox" name="drinks" value="Безалкогольное вино"> Безалкогольное вино</label>
+
+          <p class="drink-cat" style="margin-top:10px;">Крепкие напитки:</p>
+          <div class="drinks-grid">
+            <label class="check-row"><input type="checkbox" name="drinks" value="Водка"> Водка</label>
+            <label class="check-row"><input type="checkbox" name="drinks" value="Текила"> Текила</label>
+            <label class="check-row"><input type="checkbox" name="drinks" value="Егермейстер"> Егермейстер</label>
+            <label class="check-row"><input type="checkbox" name="drinks" value="Коньяк"> Коньяк</label>
+            <label class="check-row"><input type="checkbox" name="drinks" value="Виски"> Виски</label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <span class="field-label">Нужна ли помощь с размещением (отель / жильё)?</span>
+          <label class="radio-row"><input type="radio" name="stay" value="Не требуется" checked> Не требуется</label>
+          <label class="radio-row"><input type="radio" name="stay" value="Да, нужна помощь с размещением"> Да, нужна помощь с размещением</label>
+        </div>
+
+        <div class="field-group">
+          <span class="field-label">Есть ли у вас пищевая аллергия?</span>
+          <label class="radio-row"><input type="radio" name="has_allergy" value="Нет" checked onchange="toggleAllergy(false)"> Нет</label>
+          <label class="radio-row"><input type="radio" name="has_allergy" value="Да" onchange="toggleAllergy(true)"> Да</label>
+          <input type="text" name="allergy_details" id="allergy-details-input" placeholder="Укажите, на что именно аллергия" style="display:none; margin-top:8px;">
+        </div>
+
+        <button type="submit" class="btn-pill full-width" id="submit-btn">Отправить ответ</button>
+        <p id="form-status" class="status-msg"></p>
+      </form>
+    </section>
+
+    <!-- 9. ТАЙМЕР -->
+    <footer class="countdown-footer text-center">
+      <h2 class="hand-title">До встречи через...</h2>
+      <div class="timer-row">
+        <div class="t-unit"><span id="days">00</span><small>дней</small></div>
+        <span class="t-sep">:</span>
+        <div class="t-unit"><span id="hours">00</span><small>часов</small></div>
+        <span class="t-sep">:</span>
+        <div class="t-unit"><span id="minutes">00</span><small>минут</small></div>
+        <span class="t-sep">:</span>
+        <div class="t-unit"><span id="seconds">00</span><small>секунд</small></div>
+      </div>
+    </footer>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

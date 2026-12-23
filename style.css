@@ -1,0 +1,113 @@
+:root {
+  --paper: #FAF5EE;
+  --paper-card: #FFFFFF;
+  --coral: #E06D6D;
+  --coral-soft: #F4A4A4;
+  --olive: #8A9A5B;
+  --olive-dark: #6B7A43;
+  --ink: #3B3531;
+  --muted: #6E655F;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #EDE4D8;
+  background-image: radial-gradient(#D8CBB8 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.scrapbook-wrapper {
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--paper);
+  box-shadow: 0 12px 40px rgba(59, 53, 49, 0.12);
+  overflow: hidden;
+}
+
+.hand-title { font-family: 'Caveat', cursive; font-size: 2.5rem; color: var(--coral); line-height: 1.1; margin-bottom: 12px; }
+.text-center { text-align: center; }
+.body-text { font-size: 0.94rem; color: var(--muted); }
+
+.music-btn {
+  position: fixed; top: 14px; right: 14px; z-index: 99;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid var(--olive); color: var(--olive-dark);
+  padding: 8px 14px; border-radius: 30px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+}
+
+.hero-card {
+  padding: 54px 24px 36px; text-align: center;
+  background: linear-gradient(180deg, #F6ECE0 0%, var(--paper) 100%);
+  border-bottom: 2px dashed #DFD3C3;
+}
+.doodle-tag {
+  display: inline-block; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--olive-dark); background: #E9EFE0; padding: 5px 14px; border-radius: 20px; margin-bottom: 12px; font-weight: 600;
+}
+.names { font-size: 3rem; color: var(--ink); margin-bottom: 20px; }
+.names .plus { color: var(--coral); margin: 0 6px; }
+
+.heart-frame {
+  width: 290px; height: 290px; margin: 0 auto 18px; border-radius: 50%; padding: 8px;
+  background: #fff; border: 3px dashed var(--coral-soft); box-shadow: 0 8px 24px rgba(224, 109, 109, 0.18);
+}
+.heart-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; border-radius: 50%; }
+
+.ribbon-badge {
+  display: inline-block; background: var(--coral); color: #fff; font-family: 'Caveat', cursive;
+  font-size: 1.75rem; padding: 6px 26px; border-radius: 30px; transform: rotate(-2deg);
+}
+
+.paper-section { padding: 36px 26px; border-bottom: 2px dashed #E5D9C8; }
+.calendar-card { margin: 24px 20px; padding: 24px 18px; background: var(--paper-card); border-radius: 20px; border: 1.5px solid #E6DCD0; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 14px; font-size: 0.9rem; }
+.cal-head { font-weight: 600; color: var(--olive-dark); font-size: 0.78rem; }
+.cal-grid div { padding: 6px 0; }
+.cal-heart { background: var(--coral); color: #fff; font-weight: 600; border-radius: 50%; }
+.heart-location { background: #F9E3E3; border: 2px dashed var(--coral); border-radius: 28px; padding: 26px 20px; margin-top: 10px; }
+.loc-title { font-weight: 600; font-size: 1.1rem; margin-bottom: 4px; }
+.loc-addr { font-size: 0.92rem; color: var(--muted); margin-bottom: 16px; }
+
+.btn-pill {
+  display: inline-block; background: var(--coral); color: #fff; text-decoration: none;
+  padding: 11px 24px; border-radius: 30px; font-size: 0.88rem; font-weight: 600; border: none; cursor: pointer;
+}
+.btn-pill.olive { background: var(--olive); }
+.full-width { width: 100%; font-size: 1rem; padding: 14px; }
+
+.timeline { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.t-row { display: flex; align-items: center; gap: 16px; background: var(--paper-card); padding: 14px 18px; border-radius: 16px; border: 1px solid #EAE0D3; }
+.t-time { font-family: 'Caveat', cursive; font-size: 1.85rem; font-weight: 700; color: var(--olive-dark); min-width: 64px; }
+.t-info h3 { font-size: 1rem; font-weight: 600; margin-bottom: 2px; }
+.t-info p { font-size: 0.84rem; color: var(--muted); }
+
+.hearts-palette { font-size: 2.1rem; letter-spacing: 8px; margin: 14px 0; }
+.dresses-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.dress-item { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 0.72rem; color: var(--muted); }
+.dress-card { width: 58px; height: 78px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; }
+
+.memories-box { margin: 24px 20px; padding: 24px 20px; background: #F1F5EA; border: 2px dashed var(--olive); border-radius: 20px; }
+.memories-box .hand-title { color: var(--olive-dark); }
+.memories-box .body-text { margin-bottom: 16px; }
+
+.rsvp-form { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
+.field-label { display: flex; flex-direction: column; font-size: 0.88rem; font-weight: 600; gap: 6px; }
+.rsvp-form input[type="text"], .rsvp-form input[type="tel"], .rsvp-form textarea {
+  padding: 11px 14px; border: 1.5px solid #DFD4C6; border-radius: 12px; font-family: inherit; font-size: 0.92rem; background: #fff;
+}
+.field-group { display: flex; flex-direction: column; gap: 7px; background: #fff; padding: 14px; border-radius: 14px; border: 1px solid #EAE0D3; }
+.radio-row, .check-row { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; cursor: pointer; }
+.drink-cat { font-size: 0.82rem; font-weight: 600; color: var(--olive-dark); text-transform: uppercase; }
+.wine-sub { display: flex; gap: 16px; padding-left: 24px; font-size: 0.85rem; color: var(--muted); }
+.drinks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.status-msg { text-align: center; font-weight: 600; font-size: 0.9rem; }
+
+.countdown-footer { padding: 36px 20px 48px; background: #F5ECE0; }
+.timer-row { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 10px; }
+.t-unit { background: #fff; padding: 10px 14px; border-radius: 14px; min-width: 66px; border: 1px solid #E5D9C8; }
+.t-unit span { display: block; font-family: 'Caveat', cursive; font-size: 2rem; font-weight: 700; color: var(--coral); line-height: 1; }
+.t-unit small { font-size: 0.7rem; color: var(--muted); }
+.t-sep { font-family: 'Caveat', cursive; font-size: 2rem; color: var(--olive); }
